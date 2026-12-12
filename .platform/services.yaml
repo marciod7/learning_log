@@ -1,5 +1,0 @@
-# Cada serviço listado será implantado no próprio contêiner
-# como parte de seu projeto Platform.sh.
-db:
-    type: postgresql:12
-    disk: 1024
