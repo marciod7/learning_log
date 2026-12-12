@@ -1,0 +1,16 @@
+{% extends 'learning_logs/base.html' %}
+
+{% block page_header %}
+  <div class="p-3 mb-4 bg-light border rounded-3">
+    <div class="container-fluid py-4">
+      <h1 class="display-3">Acompanhe seu aprendizado.</h1>
+      
+      <p class="lead">Crie seu próprio registro de aprendizagem e mantenha uma lista dos
+      tópicos que você está estudando. Sempre que aprender algo novo
+      sobre um tópico, faça um registro resumindo o que você aprendeu.</p>
+
+      <a class="btn btn-primary btn-lg mt-1"
+          href="{% url 'accounts:register' %}">Register &raquo;</a>
+    </div>
+  </div>
+{% endblock page_header %}
